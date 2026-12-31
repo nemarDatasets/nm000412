@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG hemispheric asymmetry during reaching (Merrick et al. 2022): authors' 1000 Hz intracranial exports with reach kinematics",
-  "description": "Intracranial electrocorticography (ECoG) recordings from six patients with intractable epilepsy, three with left-hemisphere and three with right-hemisphere subdural grid implants, performing an instructed-delay reaching task on a touchscreen with each arm. The dataset repackages the authors' 1000 Hz exports in BIDS together with reach kinematics (position, speed, and angles). It supports investigation of hemispheric asymmetry in the encoding of bilateral arm kinematics in the human brain.",
-  "methods_description": "Patients with subdural grids and strips were recorded at UCI and CPMC (Nihon Kohden) and at UCSF (Tucker Davis Technologies). Signals not recorded at 1000 Hz were low-pass filtered at 500 Hz and downsampled to 1000 Hz. Patients performed two blocks of 40 instructed-delay reaching trials per arm in counterbalanced order. Kinematics were estimated from button and touch times and are provided at 100 Hz. Neural data are stored as float32 BrainVision files and kinematics as physio TSV files.",
+  "description": "Intracranial electrocorticography (ECoG) recordings from six patients with intractable epilepsy, three with left-hemisphere and three with right-hemisphere subdural grid implants, performing an instructed-delay reaching task with each arm. The dataset is a BIDS re-packaging of the authors' 1000 Hz exports and includes reach kinematics. It supports investigation of hemispheric asymmetry in the neural encoding of bilateral arm kinematics.",
+  "methods_description": "Patients were recorded at UC Irvine (Nihon Kohden, 5000 Hz), UCSF (Tucker Davis Technologies, 3052 Hz) and California Pacific Medical Center (Nihon Kohden, 1000 Hz). UCI and UCSF data were low-pass filtered at 500 Hz and downsampled to 1000 Hz. Patients performed an instructed-delay reaching task on a touchscreen, with two blocks of 40 trials per arm in counterbalanced order. Kinematics are provided at 100 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -105,8 +105,7 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "e428221ccfb5cd988cd2219be98db06a917725cf6a960e693464405e3f3b9e70"
+  "source_hash": "b243c39e51b421b1423c8a4000cade246503c55ac9ec51b12aee0d56c6315270"
 }
